@@ -1,0 +1,5 @@
+{
+  "name": "claude-whip",
+  "owner": { "name": "lenzwang06-dotcom" },
+  "plugins": [{ "name": "whip", "source": "./" }]
+}
